@@ -28,4 +28,4 @@ Balancing B.sc CS &amp; writing code
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/NotShinobu34">NotShinobu34</a></i></p>
+<p align="center"><i>⭐️✨ From <a href="https://github.com/NotShinobu34">NotShinobu34</a></i></p>
